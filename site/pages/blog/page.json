@@ -41,6 +41,25 @@
                       "sort": "newest",
                       "limit": 0,
                       "layout": "cards"
+                    },
+                    "snapshot": {
+                      "heading": "",
+                      "tagLabels": [],
+                      "total": 1,
+                      "page": 1,
+                      "pageCount": 1,
+                      "viewAllHref": null,
+                      "posts": [
+                        {
+                          "slug": "welcome",
+                          "href": "/blog/welcome",
+                          "title": "Welcome to our new site",
+                          "excerpt": "A faster site, live inventory, and easier ways to reach the right department.",
+                          "date": "2026-08-01",
+                          "image": null,
+                          "tags": []
+                        }
+                      ]
                     }
                   }
                 }
